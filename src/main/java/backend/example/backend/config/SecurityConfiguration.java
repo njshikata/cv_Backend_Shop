@@ -1,5 +1,7 @@
 package backend.example.backend.config;
 
+import backend.example.backend.config.jwt.CustomUserDetailsService;
+import backend.example.backend.config.jwt.JwtAuthenticationFilter;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

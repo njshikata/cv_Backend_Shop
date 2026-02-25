@@ -1,4 +1,4 @@
-package backend.example.backend.config;
+package backend.example.backend.config.jwt;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;

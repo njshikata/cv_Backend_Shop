@@ -8,7 +8,8 @@ public class Endpoints {
 
     // ================= PUBLIC =================
     public static final String[] PUBLIC = {
-            "/api/products/**"
+            "/api/products/**",
+            "/api/auth/**"
     };
 
     // ================= USER =================

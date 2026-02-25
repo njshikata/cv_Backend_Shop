@@ -1,4 +1,4 @@
-package backend.example.backend.config;
+package backend.example.backend.config.jwt;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

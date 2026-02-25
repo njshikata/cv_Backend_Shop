@@ -1,4 +1,4 @@
-package backend.example.backend.config;
+package backend.example.backend.config.jwt;
 
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;

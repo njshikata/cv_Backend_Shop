@@ -1,4 +1,4 @@
-package backend.example.backend.config;
+package backend.example.backend.config.jwt;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.JwtException;
