@@ -1,0 +1,15 @@
+package backend.example.backend.ENUMS;
+
+public enum ActivityAction {
+    CREATE_PRODUCT,
+    UPDATE_PRODUCT,
+    HIDE_PRODUCT,
+    APPROVE_PRODUCT,
+    CREATE_ORDER,
+    COMPLETE_ORDER,
+    REQUEST_WITHDRAW,
+    APPROVE_WITHDRAW,
+    CREATE_DISPUTE,
+    RESOLVE_DISPUTE
+}
+
